@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>金牛座 ♉ 2026七夕感情攻略・盧恩占卜</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:       #FAF8F0;
+    --sun:      #E8B830;
+    --orange:   #E07830;
+    --green:    #6A9A5A;
+    --sage:     #8ABF78;
+    --cream:    #3A2810;
+    --cream-dim:#6A5030;
+    --warm:     #F5E8C8;
+    --card-bg:  rgba(255,252,240,0.92);
+    --card-border: rgba(232,184,48,0.22);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:
+      radial-gradient(ellipse 800px 500px at 0% 0%, rgba(232,184,48,0.18), transparent 55%),
+      radial-gradient(ellipse 600px 600px at 100% 30%, rgba(106,154,90,0.14), transparent 55%),
+      radial-gradient(ellipse 500px 400px at 45% 100%, rgba(224,120,48,0.12), transparent 55%),
+      var(--bg);
+    color:var(--cream);
+    font-family:'Noto Sans TC',sans-serif;
+    line-height:2;
+    overflow-x:hidden;
+  }
+  .container{max-width:760px;margin:0 auto;padding:0 28px;}
+
+  @keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+  .reveal{animation:fadeUp 1s cubic-bezier(.2,.7,.3,1) both;animation-play-state:paused;}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(5deg)}}
+  .floaty{position:fixed;pointer-events:none;z-index:0;opacity:0.12;animation:float var(--d) ease-in-out infinite;}
+
+  /* HERO */
+  header.hero{position:relative;text-align:center;padding:90px 24px 76px;overflow:hidden;}
+  .hero-deco{position:absolute;top:50%;left:50%;transform:translate(-50%,-54%);width:520px;height:520px;opacity:0.07;z-index:0;}
+  .hero-content{position:relative;z-index:1;}
+  .qixi-badge{
+    display:inline-block;
+    background:linear-gradient(135deg,rgba(232,184,48,0.2),rgba(224,120,48,0.15));
+    border:1px solid rgba(232,184,48,0.35);
+    border-radius:999px;padding:6px 22px;
+    font-size:13px;letter-spacing:0.2em;color:var(--orange);
+    font-weight:700;margin-bottom:22px;
+  }
+  .hero h1{
+    font-family:'Noto Serif TC',serif;font-weight:900;
+    font-size:clamp(36px,7vw,60px);line-height:1.2;
+    background:linear-gradient(135deg,var(--sun) 0%,var(--orange) 50%,var(--green) 100%);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+    margin-bottom:10px;
+  }
+  .hero .sub{font-family:'Noto Serif TC',serif;font-size:clamp(16px,3vw,21px);color:var(--cream-dim);margin-bottom:26px;}
+  .hero p.lede{max-width:540px;margin:0 auto;font-size:15.5px;color:var(--cream-dim);line-height:2.1;}
+  .sun-line{width:100px;height:2px;margin:28px auto;background:linear-gradient(90deg,transparent,var(--sun),var(--orange),transparent);border-radius:2px;}
+  .scroll-hint{font-size:12px;letter-spacing:0.28em;color:var(--sun);opacity:0.7;margin-top:8px;}
+  .scroll-hint svg{display:block;margin:10px auto 0;animation:bob 2s ease-in-out infinite;}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+  /* SECTION */
+  section{position:relative;padding:55px 0;z-index:1;}
+  .section-title{font-family:'Noto Serif TC',serif;font-weight:700;font-size:clamp(20px,3.8vw,26px);text-align:center;margin-bottom:12px;color:var(--cream);}
+  .section-sub{text-align:center;color:var(--cream-dim);font-size:14.5px;max-width:480px;margin:0 auto 42px;}
+  .divider{width:56px;height:1.5px;margin:0 auto 42px;background:linear-gradient(90deg,transparent,var(--sun),transparent);}
+
+  /* CORE BANNER */
+  .core-banner{
+    background:linear-gradient(135deg,rgba(232,184,48,0.12),rgba(106,154,90,0.1));
+    border-radius:26px;padding:38px 34px;text-align:center;
+    border:1px solid rgba(232,184,48,0.22);
+  }
+  .core-banner .b-icon{font-size:36px;display:block;margin-bottom:16px;}
+  .core-banner h3{font-family:'Noto Serif TC',serif;font-size:20px;color:var(--orange);margin-bottom:14px;}
+  .core-banner p{color:var(--cream-dim);font-size:15.5px;max-width:500px;margin:0 auto;}
+
+  /* RUNE CARDS */
+  .card-grid{display:flex;flex-direction:column;gap:24px;}
+  .oracle-card{
+    background:var(--card-bg);border:1px solid var(--card-border);
+    border-radius:22px;padding:30px 28px;
+    box-shadow:0 10px 34px -18px rgba(58,40,16,0.12);
+    transition:transform .3s,box-shadow .3s;
+  }
+  .oracle-card:hover{transform:translateY(-4px);box-shadow:0 20px 44px -18px rgba(232,184,48,0.25);}
+  .card-top{display:flex;align-items:center;gap:15px;margin-bottom:14px;}
+  .card-glyph{
+    width:52px;height:52px;min-width:52px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Noto Serif TC',serif;font-size:22px;font-weight:700;
+  }
+  .g-sun{background:linear-gradient(135deg,#F5D060,var(--sun));color:#3A2810;}
+  .g-orange{background:linear-gradient(135deg,var(--sun),var(--orange));color:white;}
+  .g-green{background:linear-gradient(135deg,var(--sage),var(--green));color:white;}
+  .card-name{font-family:'Noto Serif TC',serif;font-weight:700;font-size:18px;color:var(--cream);}
+  .card-tag{display:inline-block;margin-top:4px;font-size:11.5px;padding:3px 10px;border-radius:999px;font-weight:700;}
+  .tag-main{background:rgba(232,184,48,0.2);color:#A07020;}
+  .tag-sub{background:rgba(224,120,48,0.15);color:#8A4820;}
+  .tag-warn{background:rgba(106,154,90,0.18);color:#3A6A2A;}
+  .card-body{color:var(--cream-dim);font-size:15px;}
+
+  /* DAYTIME BOX */
+  .daytime-box{
+    background:linear-gradient(135deg,rgba(232,184,48,0.12),rgba(224,120,48,0.08));
+    border-radius:26px;padding:40px 34px;
+    border:1px solid rgba(232,184,48,0.2);
+  }
+  .daytime-box h3{font-family:'Noto Serif TC',serif;font-size:20px;color:var(--orange);margin-bottom:18px;text-align:center;}
+  .daytime-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px;}
+  .daytime-item{
+    background:var(--card-bg);border:1px solid var(--card-border);
+    border-radius:16px;padding:18px 16px;text-align:center;
+  }
+  .daytime-item .d-icon{font-size:24px;display:block;margin-bottom:8px;}
+  .daytime-item h4{font-family:'Noto Serif TC',serif;font-size:14.5px;color:var(--cream);margin-bottom:6px;}
+  .daytime-item p{font-size:12.5px;color:var(--cream-dim);line-height:1.8;}
+  .daytime-why{
+    background:rgba(232,184,48,0.1);border-radius:14px;padding:18px 20px;
+    text-align:center;font-size:14.5px;color:var(--cream-dim);
+  }
+  .daytime-why strong{color:var(--orange);}
+
+  /* ACTION TIPS */
+  .action-list{display:flex;flex-direction:column;gap:16px;}
+  .action-row{
+    background:var(--card-bg);border:1px solid var(--card-border);
+    border-radius:18px;padding:20px 22px;
+    display:flex;gap:16px;align-items:flex-start;
+    box-shadow:0 6px 20px -14px rgba(58,40,16,0.1);
+  }
+  .action-num{
+    width:36px;height:36px;min-width:36px;border-radius:50%;
+    background:linear-gradient(135deg,var(--sun),var(--orange));
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;font-weight:700;color:white;
+    font-family:'Noto Serif TC',serif;
+  }
+  .action-text h4{font-family:'Noto Serif TC',serif;font-size:16px;color:var(--cream);margin-bottom:5px;}
+  .action-text p{color:var(--cream-dim);font-size:14px;}
+
+  /* COMPATIBILITY */
+  .compat-list{display:flex;flex-direction:column;gap:20px;}
+  .compat-card{
+    background:var(--card-bg);border:1px solid var(--card-border);
+    border-radius:20px;padding:26px 28px;
+    display:flex;gap:18px;align-items:flex-start;
+    box-shadow:0 6px 22px -14px rgba(58,40,16,0.1);
+  }
+  .compat-icon{
+    width:52px;height:52px;min-width:52px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-size:20px;font-weight:700;font-family:'Noto Serif TC',serif;color:white;
+  }
+  .compat-good .compat-icon{background:linear-gradient(135deg,var(--sage),var(--green));}
+  .compat-warn .compat-icon{background:linear-gradient(135deg,#C89898,#A86868);}
+  .compat-label{display:inline-block;font-size:12px;font-weight:700;padding:3px 12px;border-radius:999px;margin-bottom:8px;}
+  .compat-good .compat-label{background:rgba(106,154,90,0.18);color:#3A6A2A;}
+  .compat-warn .compat-label{background:rgba(200,152,152,0.2);color:#8A3A3A;}
+  .compat-text h4{font-family:'Noto Serif TC',serif;font-size:17px;color:var(--cream);margin-bottom:8px;}
+  .compat-text p{color:var(--cream-dim);font-size:14.5px;}
+
+  /* QUOTE */
+  .quote-box{
+    background:var(--card-bg);border-radius:22px;padding:42px 36px;
+    text-align:center;border:1px solid var(--card-border);
+    box-shadow:0 8px 28px -15px rgba(58,40,16,0.1);
+  }
+  .quote-box .qm{font-family:'Noto Serif TC',serif;font-size:52px;color:var(--sun);opacity:0.4;line-height:0.5;display:block;margin-bottom:16px;}
+  .quote-box p{font-family:'Noto Serif TC',serif;font-size:17px;color:var(--cream);max-width:500px;margin:0 auto;line-height:2.1;}
+
+  /* 199 BLOCK */
+  .price-block{
+    background:linear-gradient(135deg,#3A2010,var(--sun));
+    border-radius:28px;padding:50px 40px;text-align:center;
+    position:relative;overflow:hidden;
+    box-shadow:0 24px 60px -20px rgba(232,184,48,0.45);
+  }
+  .price-block::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 85% 15%,rgba(224,120,48,0.25),transparent 45%),
+      radial-gradient(circle at 15% 85%,rgba(106,154,90,0.18),transparent 45%);
+  }
+  .price-inner{position:relative;z-index:1;}
+  .price-badge{
+    display:inline-block;background:rgba(255,255,255,0.15);
+    border:1px solid rgba(255,255,255,0.28);border-radius:999px;
+    padding:7px 24px;font-size:13px;font-weight:700;
+    letter-spacing:0.2em;color:white;margin-bottom:20px;
+  }
+  .price-block h2{font-family:'Noto Serif TC',serif;font-weight:900;font-size:clamp(22px,4vw,32px);color:white;margin-bottom:8px;}
+  .price-sub{font-size:15px;color:rgba(255,255,255,0.75);margin-bottom:24px;}
+  .price-amount{font-family:'Noto Serif TC',serif;font-size:clamp(52px,9vw,72px);font-weight:900;color:white;line-height:1;margin:16px 0 6px;}
+  .price-amount span{font-size:0.45em;vertical-align:top;margin-top:14px;display:inline-block;}
+  .price-time{font-size:14px;color:rgba(255,255,255,0.72);margin-bottom:10px;}
+  .price-deadline{
+    display:inline-block;background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.25);border-radius:12px;
+    padding:10px 24px;font-size:14px;color:rgba(255,255,255,0.85);
+    margin-bottom:28px;letter-spacing:0.04em;
+  }
+  .price-deadline strong{color:white;}
+  .price-cta{
+    display:inline-block;background:white;
+    color:var(--orange);font-family:'Noto Serif TC',serif;font-weight:700;
+    font-size:17px;padding:15px 44px;border-radius:999px;
+    text-decoration:none;transition:transform .2s,box-shadow .2s;
+    box-shadow:0 8px 28px -8px rgba(58,40,16,0.35);letter-spacing:0.05em;
+  }
+  .price-cta:hover{transform:translateY(-2px);box-shadow:0 16px 36px -8px rgba(58,40,16,0.4);}
+  .price-note{margin-top:16px;font-size:13px;color:rgba(255,255,255,0.55);}
+  .price-more{margin-top:20px;font-size:14px;color:rgba(255,255,255,0.65);font-style:italic;}
+
+  /* EXTRA CTA */
+  .extra-section{padding:50px 0 100px;}
+  .extra-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .extra-opt{
+    background:var(--card-bg);border:1px solid var(--card-border);
+    border-radius:20px;padding:24px 20px;text-align:center;
+    box-shadow:0 6px 22px -14px rgba(58,40,16,0.1);
+    transition:transform .3s,border-color .3s;
+  }
+  .extra-opt:hover{transform:translateY(-3px);border-color:rgba(232,184,48,0.4);}
+  .extra-opt .e-icon{font-size:24px;display:block;margin-bottom:10px;}
+  .extra-opt h4{font-family:'Noto Serif TC',serif;font-size:15px;color:var(--cream);margin-bottom:8px;}
+  .extra-opt p{font-size:12.5px;color:var(--cream-dim);margin-bottom:14px;line-height:1.8;}
+  .line-btn{
+    display:inline-flex;align-items:center;gap:6px;padding:7px 18px;
+    background:linear-gradient(135deg,var(--sun),var(--orange));
+    color:white;font-weight:700;border-radius:999px;font-size:13px;
+    text-decoration:none;transition:opacity .2s;
+  }
+  .line-btn:hover{opacity:0.85;}
+  .cta-note{
+    text-align:center;margin-top:32px;
+    background:rgba(232,184,48,0.08);
+    border:1px solid rgba(232,184,48,0.18);
+    border-radius:14px;padding:20px 24px;color:var(--cream-dim);font-size:14px;
+  }
+
+  footer{text-align:center;padding:40px 24px 60px;font-size:12.5px;color:rgba(232,184,48,0.4);letter-spacing:0.08em;}
+
+  @media(max-width:600px){
+    .hero{padding:72px 20px 60px;}
+    .daytime-grid{grid-template-columns:1fr;}
+    .extra-grid{grid-template-columns:1fr;}
+    .oracle-card,.compat-card{padding:24px 18px;}
+    .price-block{padding:40px 22px;}
+    .quote-box{padding:32px 22px;}
+  }
+</style>
+</head>
+<body>
+
+<script>
+  const floaties=[
+    {top:'6%',left:'3%',size:20,d:'7s',e:'🌻'},
+    {top:'25%',left:'92%',size:16,d:'9s',e:'🌸'},
+    {top:'55%',left:'2%',size:18,d:'8s',e:'🌼'},
+    {top:'78%',left:'91%',size:14,d:'6s',e:'🌻'},
+  ];
+  document.addEventListener('DOMContentLoaded',()=>{
+    floaties.forEach((f,i)=>{
+      const el=document.createElement('div');
+      el.className='floaty';
+      el.style.cssText=`top:${f.top};left:${f.left};font-size:${f.size}px;--d:${f.d};animation-delay:${i*1.8}s`;
+      el.textContent=f.e;
+      document.body.appendChild(el);
+    });
+  });
+</script>
+
+<header class="hero">
+  <svg class="hero-deco" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="95" fill="none" stroke="#E8B830" stroke-width="1.2"/>
+    <circle cx="100" cy="100" r="78" fill="none" stroke="#E07830" stroke-width="0.8" stroke-dasharray="4 6"/>
+    <circle cx="100" cy="100" r="60" fill="none" stroke="#6A9A5A" stroke-width="1"/>
+    <circle cx="100" cy="100" r="42" fill="none" stroke="#E8B830" stroke-width="0.6" stroke-dasharray="2 5"/>
+    <circle cx="100" cy="100" r="24" fill="none" stroke="#E07830" stroke-width="0.8"/>
+    <!-- 太陽射線 -->
+    <line x1="100" y1="5" x2="100" y2="28" stroke="#E8B830" stroke-width="1.2" opacity="0.6"/>
+    <line x1="158" y1="42" x2="142" y2="58" stroke="#E8B830" stroke-width="0.9" opacity="0.5"/>
+    <line x1="42" y1="42" x2="58" y2="58" stroke="#E8B830" stroke-width="0.9" opacity="0.5"/>
+    <line x1="195" y1="100" x2="172" y2="100" stroke="#E07830" stroke-width="0.9" opacity="0.5"/>
+    <line x1="5" y1="100" x2="28" y2="100" stroke="#E07830" stroke-width="0.9" opacity="0.5"/>
+  </svg>
+  <div class="hero-content reveal">
+    <div class="qixi-badge">☀️ 2026 七夕感情攻略 ☀️</div>
+    <h1>♉ 金牛座</h1>
+    <div class="sub">七夕感情攻略｜盧恩符文占卜解析</div>
+    <div class="sun-line"></div>
+    <p class="lede">Dagaz 說今年七夕是一個光明的轉化點，Fehu 說你的付出會有真實的回報。金牛座，這個七夕約白天、說清楚、不讓對方猜——陽光下的感情，比夜晚更讓人看清楚彼此。</p>
+    <div class="scroll-hint">
+      展開你的七夕牌陣
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8B830" stroke-width="1.8"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- CORE -->
+  <section id="keynote">
+    <div class="core-banner reveal">
+      <span class="b-icon">☀️</span>
+      <h3>這個七夕的核心訊息：白天約會，說清楚，付出有回報</h3>
+      <p>Dagaz 說今年七夕對金牛座是一個感情的轉化點，Fehu 說付出會有真實的回報。但 Kenaz 逆位提醒：金牛座習慣用行動代替語言，這個七夕要把心裡的話說出來——不要讓對方猜，直接說，反而讓感情能量更流動。</p>
+    </div>
+  </section>
+
+  <!-- RUNE CARDS -->
+  <section id="cards">
+    <h2 class="section-title">這次抽到的牌</h2>
+    <p class="section-sub">三張盧恩符文，說出金牛座這個七夕的感情能量和方向。</p>
+    <div class="divider"></div>
+
+    <div class="card-grid">
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-sun">ᛞ</div>
+          <div>
+            <div class="card-name">Dagaz 黎明・轉化</div>
+            <span class="card-tag tag-main">主牌・七夕能量</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Dagaz 是黎明和光明轉化的符文——它出現在七夕這個特別的日子，說的是今年七夕對金牛座來說是一個感情上真實的轉化點。白天的陽光能量和 Dagaz 的光明完全呼應：在光線下見面、說話、看清彼此，比夜晚的�暧昧更能讓感情往前走一步。
+        </div>
+      </article>
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-orange">ᚠ</div>
+          <div>
+            <div class="card-name">Fehu 豐盛・付出</div>
+            <span class="card-tag tag-sub">輔助牌・行動訊號</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Fehu 說你這個七夕的付出會有真實的回報——準備的心意、說出口的話、用心的小細節，對方都感受得到。這張牌特別鼓勵金牛座：不要怕付出太多，Fehu 說這個七夕你給出去的，會以一種你喜歡的方式回來。
+        </div>
+      </article>
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-green">ᚲ</div>
+          <div>
+            <div class="card-name">Kenaz 火炬・溝通</div>
+            <span class="card-tag tag-warn">輔助牌・注意事項</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Kenaz 逆位是這個七夕最重要的提醒——金牛座習慣用行動表達愛，但今天要把心裡的話說出來，不要讓對方猜。猜來猜去很累，說清楚才是對彼此最好的禮物。說話時機選好，不要在人多的地方說重要的話，找一個只有你們兩個人的安靜瞬間。
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- DAYTIME -->
+  <section id="daytime">
+    <h2 class="section-title">為什麼這個七夕要約白天？</h2>
+    <p class="section-sub">Dagaz 的光明能量說：陽光下的感情，更真實、更清晰、更讓人記得。</p>
+    <div class="divider"></div>
+
+    <div class="daytime-box reveal">
+      <h3>☀️ 白天約會地點推薦</h3>
+      <div class="daytime-grid">
+        <div class="daytime-item">
+          <span class="d-icon">💐</span>
+          <h4>花市或花店</h4>
+          <p>Fehu 說用心的小細節最動人。一起挑一束花，比直接買好更有參與感。</p>
+        </div>
+        <div class="daytime-item">
+          <span class="d-icon">🌿</span>
+          <h4>植物園或公園</h4>
+          <p>Dagaz 的光明能量在戶外最強。散步時說話，比坐著面對面更輕鬆自然。</p>
+        </div>
+        <div class="daytime-item">
+          <span class="d-icon">☕</span>
+          <h4>有質感的下午茶</h4>
+          <p>安靜、有點私密、可以好好說話。Kenaz 說選對環境，話才說得出口。</p>
+        </div>
+        <div class="daytime-item">
+          <span class="d-icon">🎨</span>
+          <h4>市集或美術館</h4>
+          <p>邊走邊看邊聊，壓力小、話題多，金牛座最適合這種有內容的約會。</p>
+        </div>
+      </div>
+      <div class="daytime-why">
+        <strong>為什麼選白天？</strong> Dagaz 說光明中看見彼此，比夜晚的暧昧更能讓感情往前一步。白天的氛圍輕鬆、不帶壓力，Kenaz 說在這樣的環境裡，那些說不出口的話更容易自然地流出來。
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTION TIPS -->
+  <section id="actions">
+    <h2 class="section-title">金牛座的七夕五個行動</h2>
+    <p class="section-sub">Fehu 說付出有回報，Kenaz 說說清楚不讓猜——這五個具體行動幫你把感情往前推一步。</p>
+    <div class="divider"></div>
+
+    <div class="action-list reveal">
+      <div class="action-row">
+        <div class="action-num">1</div>
+        <div class="action-text">
+          <h4>說出那句你放了很久的話</h4>
+          <p>Kenaz 逆位說今天就是說出口的日子。不需要完美的時機，找一個只有你們兩個人的安靜瞬間，把那句放在心裡的話說出來。說了，關係才能往前；不說，對方永遠不知道。</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <div class="action-num">2</div>
+        <div class="action-text">
+          <h4>帶一個他喜歡的小東西</h4>
+          <p>Fehu 說細節讓人感動。不需要很貴，但要是他說過喜歡的——那個餅乾口味、那個品牌的飲料、那本他提過想看的書。用心記住的，比昂貴的禮物更讓人心動。</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <div class="action-num">3</div>
+        <div class="action-text">
+          <h4>散步時牽手</h4>
+          <p>金牛座的肢體接觸是最強的愛的語言。走著走著，自然地牽起他的手——不需要說什麼，這個動作說的比任何話都多。Fehu 說你給出去的，他感受得到。</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <div class="action-num">4</div>
+        <div class="action-text">
+          <h4>問他「今天你開心嗎」</h4>
+          <p>Kenaz 說溝通從最簡單的開始。這句話看起來很普通，但它打開了一個讓對方說話的空間。然後真正聽他說——不要想著下一句要說什麼，就只是聽完。</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <div class="action-num">5</div>
+        <div class="action-text">
+          <h4>在分開前約下一次</h4>
+          <p>Dagaz 說今天的轉化點要繼續走下去。七夕快結束的時候，說：「下次我們去⋯⋯」讓對方知道你想繼續，也讓這個七夕的能量延續到下一次見面。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPATIBILITY -->
+  <section id="compat">
+    <h2 class="section-title">金牛座的七夕星座配對</h2>
+    <p class="section-sub">這個七夕，和誰最有感情能量？和誰要注意？</p>
+    <div class="divider"></div>
+
+    <div class="compat-list">
+      <div class="compat-card compat-good reveal">
+        <div class="compat-icon">♉</div>
+        <div class="compat-text">
+          <span class="compat-label">✦ 最有默契・強力推薦</span>
+          <h4>金牛座 ♉ × 金牛座</h4>
+          <p>同星座的組合這個七夕特別有能量——兩個金牛座對生活的品味、對感情的認真程度、對安全感的需求幾乎一模一樣。你說的話他懂，他重視的你也重視，不需要解釋太多就能理解彼此。Fehu 說這個組合的付出和回報最平衡，Dagaz 說兩個金牛座一起在七夕白天出去，能量是加倍的。如果你喜歡的人是金牛座，這個七夕就是最好的時機。</p>
+        </div>
+      </div>
+
+      <div class="compat-card compat-warn reveal">
+        <div class="compat-icon">♒</div>
+        <div class="compat-text">
+          <span class="compat-label">⚠️ 需注意・這個七夕容易雞同鴨講</span>
+          <h4>水瓶座 ♒ × 七夕能量不合</h4>
+          <p>金牛座和水瓶座平時就容易因為思維方式不同而有摩擦，這個七夕這個落差會更明顯。金牛座想要踏實的、有感的互動，水瓶座可能覺得七夕的儀式感太刻意、太沉重，說出來的話讓金牛座感覺被潑冷水。Kenaz 逆位說溝通已經不容易了，和水瓶座在這個七夕更難說到一個頻道。這個七夕不適合和水瓶座認真討論感情，輕鬆就好，重要的話留到別的時候說。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section id="quote">
+    <div class="quote-box reveal">
+      <span class="qm">"</span>
+      <p>金牛座，你最深的愛從來不缺，缺的只是讓對方看見它的那個瞬間。這個七夕，帶他去有陽光的地方，說出那句你放了很久的話——Dagaz 說，光明中說出口的感情，是最真實的那種。</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- 199 BLOCK -->
+<section style="padding:60px 0 0;position:relative;z-index:1;">
+  <div class="container">
+    <div class="price-block reveal">
+      <div class="price-inner">
+        <div class="price-badge">☀️ 七夕限定・限時開放</div>
+        <h2>七夕感情健檢</h2>
+        <div class="price-sub">20分鐘感情合盤・快速看清這段關係的能量走向</div>
+        <div class="price-amount"><span>NT$</span>199</div>
+        <div class="price-time">⏱ 20分鐘・一對一感情合盤</div>
+        <div class="price-deadline">
+          ⏰ 限時開放：<strong>8/16（六）－ 8/22（五）</strong>
+        </div>
+        <a class="price-cta" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊「七夕健檢」立即預約</a>
+        <div class="price-note">私訊麵包學長 LINE @423hhxdn，留言「七夕健檢」即可預約</div>
+        <div class="price-more">體驗後想看得更完整？下方有更多諮詢方案 👇</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXTRA CTA -->
+<section class="extra-section">
+  <div class="container">
+    <h2 class="section-title" style="margin-bottom:12px;">想看得更完整？</h2>
+    <p class="section-sub">七夕之後，感情的路還很長——這些方案幫你走得更清楚、更穩。</p>
+
+    <div class="extra-grid reveal">
+      <div class="extra-opt">
+        <span class="e-icon">🔮</span>
+        <h4>盧恩符文占卜</h4>
+        <p>想知道對方真實的想法？想客觀了解感情能量走向？完整盧恩占卜幫你看清楚。</p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="extra-opt">
+        <span class="e-icon">⭐</span>
+        <h4>紫微斗數合盤</h4>
+        <p>想深入看兩人的緣分深淺、命盤契合度？完整合盤幫你看見這段關係的天命走向。</p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="extra-opt">
+        <span class="e-icon">💰</span>
+        <h4>金錢靈氣體驗</h4>
+        <p>想讓自己的整體能量更好？金錢靈氣幫你把能量補滿，愛情與豐盛同步流動。</p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="extra-opt">
+        <span class="e-icon">🌀</span>
+        <h4>奇門遁甲・開桃花</h4>
+        <p>想讓好緣分更主動找上門？順應天地氣息調整能量，讓宇宙幫你助攻。</p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+    </div>
+
+    <div class="cta-note">
+      📣 所有方案私訊麵包學長 LINE <strong>@423hhxdn</strong> 詢問，七夕健檢 199 方案 <strong>8/22 截止</strong>，名額有限，歡迎提早預約。
+    </div>
+  </div>
+</section>
+
+<footer>
+  ♉ Taurus · 2026 七夕感情攻略 · Rune Reading
+</footer>
+
+<script>
+  const observer=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{if(e.isIntersecting) e.target.style.animationPlayState='running';});
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
